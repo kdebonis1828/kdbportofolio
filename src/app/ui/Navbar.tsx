@@ -6,34 +6,32 @@ import { FaEnvelope, FaFile, FaHome, FaProjectDiagram, FaUserTie } from "react-i
 export const Navbar = () => {
   return (
     <>
-    <div className="md:hidden flex  font-bold text-xl text-[var(--text)] h-[80px] m-auto justify-between w-full bg-[var(--secondary)] p-6 rounded-tr-3xl rounded-tl-3xl">
+    <div className="sm:hidden z-10 flex font-bold text-[var(--text)] h-[80px] text-center justify-around w-full bg-[var(--secondary)] p-5 rounded-tr-3xl rounded-tl-3xl">
       <Link href="/portfolio">
-        <FaHome className="text-3xl" />
+        <FaHome className="text-3xl mx-auto" />
+        <span className="text-xs">Home</span>
       </Link>
       <Link href="/portfolio/projects">
-        <FaProjectDiagram className="text-3xl" />
+        <FaProjectDiagram className="text-3xl mx-auto" />
+        <span className="text-xs">Projects</span>
       </Link>
-      <a href="">
-        <FaFile className="text-3xl" />
-      </a>
       <Link href="/portfolio/contact">
-        <FaEnvelope className="text-3xl"/>
+        <FaEnvelope className="text-3xl mx-auto"/>
+        <span className="text-xs">Contact</span>
       </Link>
       <Link href="/portfolio/about">
-          <FaUserTie className="text-3xl"/>     
+          <FaUserTie className="text-3xl mx-auto"/>  
+        <span className="text-xs">About</span>
       </Link>
     </div>
-
-    <div className="hidden md:block">
+    {/* Desktop Navbar */}
+    <div className="hidden sm:flex space-x-6 mt-8 h-[80px] ml-5 z-10">
         <Link href="/portfolio">
           Home
         </Link>
         <Link href="/portfolio/projects">
           Projects
         </Link>
-        <a href="">
-          Resume
-        </a>
         <Link href="/portfolio/contact">
           Contact
         </Link>
