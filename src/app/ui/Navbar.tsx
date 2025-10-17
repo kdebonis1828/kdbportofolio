@@ -1,12 +1,12 @@
 "use client"
 import Link from "next/link"
-import { FaEnvelope, FaFile, FaHome, FaProjectDiagram, FaUserTie } from "react-icons/fa"
+import { FaEnvelope, FaHome, FaProjectDiagram, FaUserTie } from "react-icons/fa"
 
 
 export const Navbar = () => {
   return (
     <>
-    <div className="sm:hidden z-10 flex font-bold text-[var(--text)] h-[80px] text-center justify-around w-full bg-[var(--secondary)] p-5 rounded-tr-3xl rounded-tl-3xl">
+    <div className="sm:hidden z-12 flex font-bold text-[var(--text)] h-[80px] text-center justify-around w-full bg-[var(--secondary)] p-5 rounded-tr-3xl rounded-tl-3xl">
       <Link href="/portfolio">
         <FaHome className="text-3xl mx-auto" />
         <span className="text-xs">Home</span>
