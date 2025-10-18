@@ -29,7 +29,7 @@ export default function Home() {
                     transition={{duration: 1.5}}
                     whileHover={{scale: 1.1}}
                     whileTap={{scale: 0.95}}                
-                    className='text-3xl font-bold cursor-pointer border-4 border-[var(--buttons)] rounded-2xl inline-block p-2 w-[176px]'
+                    className='text-3xl font-bold cursor-pointer border-4 border-[var(--accent)] rounded-2xl inline-block p-2 w-[176px]'
                 >
                     Github
                 </motion.button>
@@ -39,7 +39,7 @@ export default function Home() {
                     transition={{duration: 1.5}}
                     whileHover={{scale: 1.1}}
                     whileTap={{scale: 0.95}}
-                    className='text-3xl font-bold border-4 border-[var(--buttons)] rounded-2xl inline-block p-2  w-[176px]'
+                    className='text-3xl font-bold border-4 border-[var(--accent)] rounded-2xl inline-block p-2  w-[176px]'
                 >
                     <a download="KevinDeBonis_cv.pdf" href="/kevindb_cv.pdf">
                         Resume

@@ -3,24 +3,23 @@ import { Project } from "@/app/lib/definitions";
 import { motion } from "framer-motion";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
-
 interface Props {
   project: Project
 }
 
 export const ProjectCard = ({project}: Props) => {
   return (
-    <div className="bg-[var(--background)] min-h-screen flex items-center justify-center py-16 px-4">
+    <div className="py-8 mt-8 flex items-center justify-center px-4">
       <motion.div
         initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
+        animate={{opacity: 1, y: 0}}
         transition={{ duration: 0.6 }}
         className="relative max-w-md w-full bg-[var(--secondary)] rounded-2xl overflow-hidden shadow-2xl hover:shadow-[0_0_30px_var(--buttons)] transition-all duration-300"
       >
         {/* Imagen */}
         <div className="relative h-[220px] overflow-hidden">
           <img
-            src="https://i.pinimg.com/1200x/9b/4e/e0/9b4ee057076232fb57c48cf80947f8a7.jpg"
+            src={project.image}
             alt="react"
             className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
           />
