@@ -2,6 +2,7 @@
 import bgMain from '../../../public/bg-main.jpg';
 import Image from "next/image";
 import {motion} from "motion/react";
+import { FaArrowAltCircleDown, FaChevronDown } from 'react-icons/fa';
 
 export default function Home() {
     return (
@@ -13,7 +14,7 @@ export default function Home() {
             style={{objectFit: "cover"}}
             priority
         />
-        <div className='flex flex-col mt-24 justify-center relative z-10 ml-4'>
+        <div className='flex flex-col mt-12 justify-center relative z-10 ml-4'>
             <motion.div
                 initial={{ opacity: 0, y: 0 }}
                 animate={{ opacity: 1, y: 50 }}
@@ -45,6 +46,15 @@ export default function Home() {
                         Resume
                     </a>
                 </motion.button>
+                <motion.div
+                    initial={{opacity: 0, y: 200}}
+                    animate={{opacity: 1, y: 0}}
+                    transition={{duration: 1.8}}
+                    className='flex flex-col justify-center items-center sm:hidden'
+                >
+                    <h3 className='p-2 text-2xl'>Scroll to see more</h3>
+                    <FaChevronDown className='animate-bounce text-4xl text-center mt-2 text-[var(--accent)]' />
+                </motion.div>
             </div>
         </div>
     </div>)

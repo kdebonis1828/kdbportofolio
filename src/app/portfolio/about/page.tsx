@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 
 export default function About() {
   return (
-    <section className="min-h-screen text-[var(--text)] flex flex-col justify-center items-center px-6 py-20 md:px-24">
+    <section className="min-h-screen text-[var(--text)] flex flex-col justify-center items-center md:justify-start px-6 py-20 md:py-12  md:px-12">
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}

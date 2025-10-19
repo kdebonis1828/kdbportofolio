@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="relative min-h-screen  overflow-hidden">
+    <div className="relative overflow-hidden">
       <div
         className="absolute inset-0 bg-[url('/bg-general.jpg')] bg-cover bg-center"
       >
