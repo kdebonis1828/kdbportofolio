@@ -9,10 +9,11 @@ interface Props {
 
 export const ProjectCard = ({project}: Props) => {
   return (
-    <div className="py-8 mt-8 flex items-center justify-center px-4">
+    <div className="py-16 mt-8 flex items-center justify-center px-4">
       <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        animate={{opacity: 1, y: 0}}
+        initial={{ opacity: 0, y: 30}}
+        whileInView={{opacity: 1, y: 0}}
+        exit={{opacity:0, y:0}}
         transition={{ duration: 0.6 }}
         className="relative max-w-md w-full bg-[var(--secondary)] rounded-2xl overflow-hidden shadow-2xl hover:shadow-[0_0_30px_var(--buttons)] transition-all duration-300"
       >

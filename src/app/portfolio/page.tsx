@@ -32,7 +32,9 @@ export default function Home() {
                     whileTap={{scale: 0.95}}                
                     className='text-3xl font-bold cursor-pointer border-4 border-[var(--accent)] rounded-2xl inline-block p-2 w-[176px]'
                 >
-                    Github
+                    <a target='_blank' href="https://github.com/sh3rlock7">
+                        Github
+                    </a>
                 </motion.button>
                 <motion.button
                     initial={{opacity: 0, y: 200}}
