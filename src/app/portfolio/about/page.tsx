@@ -7,7 +7,7 @@ export default function About() {
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1 }}
+        transition={{ duration: 1.2 }}
         className="max-w-3xl text-center space-y-8"
       >
         {/* Title */}
