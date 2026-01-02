@@ -25,16 +25,15 @@ export default function About() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.3, duration: 1 }}
-          className="text-lg leading-relaxed text-[var(--text)]/90"
+          className="text-lg leading-relaxed text-[var(--text)]"
         >
           Hey there 👋 I’m <span className="font-semibold text-[var(--buttons)]">Kevin De Bonis</span>, 
           a passionate Frontend Developer based in Germany. I love crafting elegant, 
           fast, and accessible web experiences using modern tools like{" "}
           <span className="font-semibold">React</span>,{" "}
           <span className="font-semibold">TypeScript</span>, and{" "}
-          <span className="font-semibold">TailwindCSS</span>.
-        </motion.p>
-
+          <span className="font-semibold">TailwindCSS</span > 
+         </motion.p> 
         {/* What I do */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -45,7 +44,7 @@ export default function About() {
           <h2 className="text-2xl font-bold text-[var(--buttons)]">
             What I do
           </h2>
-          <p className="text-lg text-[var(--text)]/90">
+          <p className="text-lg text-[var(--text)]">
             I build dynamic, user-centered web applications that combine performance
             and design. My focus is clean code, accessibility, and smooth user interactions.
             I thrive in collaborative environments and love turning ideas into functional,
@@ -63,7 +62,7 @@ export default function About() {
           <h2 className="text-2xl font-bold text-[var(--buttons)]">
             Tech I work with
           </h2>
-          <div className="flex flex-wrap justify-center gap-3 text-[var(--text)]/80">
+          <div className="flex flex-wrap justify-center gap-3 text-[var(--text)]">
             {[
               "React.js",
               "TypeScript",
@@ -74,7 +73,8 @@ export default function About() {
               "Git",
               "Jest",
               "Github",
-              "React Testing Library"
+              "React Testing Library",
+              "Shadcn UI"
             ].map((tech) => (
               <span
                 key={tech}

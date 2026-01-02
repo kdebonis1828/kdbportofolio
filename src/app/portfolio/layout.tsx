@@ -6,7 +6,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <div className="relative overflow-hidden">
       <div
-        className="absolute inset-0 bg-[url('/bg-general.jpg')] bg-cover bg-center"
+        className="absolute inset-0 bg-[url('/bg-general.jpg')] bg-cover bg-center md:bg-[url('/bg-desktop.jpg')]"
       >
         <div className="absolute inset-0 bg-black/30" />
       </div>

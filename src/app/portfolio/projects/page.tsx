@@ -10,15 +10,17 @@ export default function Projects() {
       initial={{opacity:0, y:-20}}
       animate={{opacity: 1, y: 0}}
       transition={{duration: 0.6}}
-      className="text-5xl text-center font-bold text-[var(--buttons)] mt-8 mb-8"
+      className="text-5xl md:text-7xl text-center font-bold text-[var(--accent)] mt-8 md:mt-2 mb-6"
     >
       My projects
     </motion.h1>
-    {
-      ProjectsData.map(project => (
-        <ProjectCard key={project.id} project={project}/>
-      ))
-    }
+    <div className="md:flex md:justify-around">
+      {
+        ProjectsData.map(project => (
+          <ProjectCard key={project.id} project={project}/>
+        ))
+      }
+    </div>
    </div>
   );
 }

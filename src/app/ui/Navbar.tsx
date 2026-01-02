@@ -15,7 +15,7 @@ export const Navbar = () => {
         <FaProjectDiagram className="text-3xl mx-auto" />
         <span className="text-xs">Projects</span>
       </Link>
-      <Link href="/portfolio/contact">
+      <Link href="/portfolio/contact" >
         <FaEnvelope className="text-3xl mx-auto"/>
         <span className="text-xs">Contact</span>
       </Link>
@@ -25,17 +25,17 @@ export const Navbar = () => {
       </Link>
     </div>
     {/* Desktop Navbar */}
-    <div className="hidden sm:flex space-x-6 mt-8 h-[80px] ml-5 z-10">
-        <Link href="/portfolio">
+    <div className="hidden sm:flex space-x-10 mt-8 h-[80px] ml-10 z-10">
+        <Link href="/portfolio" className="hover:text-[var(--accent)]">
           Home
         </Link>
-        <Link href="/portfolio/projects">
+        <Link href="/portfolio/projects" className="hover:text-[var(--accent)]">
           Projects
         </Link>
-        <Link href="/portfolio/contact">
+        <Link href="/portfolio/contact" className="hover:text-[var(--accent)]">
           Contact
         </Link>
-        <Link href="/portfolio/about">
+        <Link href="/portfolio/about" className="hover:text-[var(--accent)]">
             About     
         </Link>
     </div>
