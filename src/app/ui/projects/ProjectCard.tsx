@@ -14,7 +14,7 @@ export const ProjectCard = ({ project }: Props) => {
         whileInView={{ opacity: 1 }}
         exit={{ opacity: 0 }}
         transition={{ duration: 1 }}
-        className="relative max-w-md w-full h-[520px] bg-[var(--secondary)] rounded-2xl overflow-hidden shadow-2xl hover:shadow-[0_0_30px_var(--buttons)] transition-all duration-300"
+        className="relative max-w-md w-full h-[520px] bg-[var(--secondary)]/90 rounded-2xl overflow-hidden shadow-2xl hover:shadow-[0_0_30px_var(--buttons)] transition-all duration-300"
       >
         {/* Imagen */}
         <div className="relative h-[220px] overflow-hidden">
