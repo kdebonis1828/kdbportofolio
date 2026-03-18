@@ -1,6 +1,6 @@
 
 import { Navbar } from "../ui/Navbar";
-import { motion } from "framer-motion";
+
 
 export default function Layout({ children }: { children: React.ReactNode }) {
   return (

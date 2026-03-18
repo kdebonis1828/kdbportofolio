@@ -1,5 +1,6 @@
 import { Project } from "@/app/lib/definitions";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
 interface Props {
@@ -18,7 +19,7 @@ export const ProjectCard = ({ project }: Props) => {
       >
         {/* Imagen */}
         <div className="relative h-[220px] overflow-hidden">
-          <img
+          <Image
             src={project.image}
             alt={project.title}
             className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
