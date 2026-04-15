@@ -2,7 +2,16 @@
 
 import nodemailer from "nodemailer";
 
-export async function sendEmailAction(prevState: any, formData: FormData) {
+export type SendEmailState = {
+  error: string | null;
+  success: boolean;
+  timestamp?: number;
+};
+
+export async function sendEmailAction(
+  prevState: SendEmailState,
+  formData: FormData
+): Promise<SendEmailState> {
   const name = formData.get("name") as string;
   const email = formData.get("email") as string;
   const message = formData.get("message") as string;
@@ -52,3 +61,4 @@ export async function sendEmailAction(prevState: any, formData: FormData) {
     return { error: "Failed to send the email. Please try again later.", success: false };
   }
 }
+

@@ -3,12 +3,22 @@
 import { motion } from "framer-motion";
 import { useActionState, useEffect, useRef } from "react";
 import { toast } from "sonner";
-import { sendEmailAction } from "@/app/actions/sendEmail";
+import { sendEmailAction, type SendEmailState } from "@/app/actions/sendEmail";
 import { FaPaperPlane, FaSpinner } from "react-icons/fa";
 
 export const ContactForm = () => {
   const formRef = useRef<HTMLFormElement>(null);
-  const [state, formAction, isPending] = useActionState(sendEmailAction, { success: false, error: null });
+
+  const initialState: SendEmailState = {
+    success: false,
+    error: null,
+    timestamp: undefined,
+  };
+
+  const [state, formAction, isPending] = useActionState(
+    sendEmailAction,
+    initialState,
+  );
 
   useEffect(() => {
     if (state.success && state.timestamp) {
@@ -41,7 +51,10 @@ export const ContactForm = () => {
         className="w-full max-w-lg bg-[var(--secondary)] p-8 rounded-2xl shadow-2xl border border-[var(--buttons)]/20 space-y-6"
       >
         <div className="flex flex-col">
-          <label htmlFor="name" className="text-[var(--text)] mb-2 font-semibold">
+          <label
+            htmlFor="name"
+            className="text-[var(--text)] mb-2 font-semibold"
+          >
             Name
           </label>
           <input
@@ -56,7 +69,10 @@ export const ContactForm = () => {
         </div>
 
         <div className="flex flex-col">
-          <label htmlFor="email" className="text-[var(--text)] mb-2 font-semibold">
+          <label
+            htmlFor="email"
+            className="text-[var(--text)] mb-2 font-semibold"
+          >
             Email
           </label>
           <input
@@ -71,7 +87,10 @@ export const ContactForm = () => {
         </div>
 
         <div className="flex flex-col">
-          <label htmlFor="message" className="text-[var(--text)] mb-2 font-semibold">
+          <label
+            htmlFor="message"
+            className="text-[var(--text)] mb-2 font-semibold"
+          >
             Message
           </label>
           <textarea
