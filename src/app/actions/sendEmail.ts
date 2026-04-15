@@ -10,7 +10,7 @@ export type SendEmailState = {
 
 export async function sendEmailAction(
   prevState: SendEmailState,
-  formData: FormData
+  formData: FormData,
 ): Promise<SendEmailState> {
   const name = formData.get("name") as string;
   const email = formData.get("email") as string;
@@ -24,14 +24,17 @@ export async function sendEmailAction(
 
   if (!GMAIL_USER || !GMAIL_APP_PASSWORD) {
     console.error("Missing Gmail credentials in environment variables.");
-    return { error: "Server misconfiguration. Please contact support.", success: false };
+    return {
+      error: "Server misconfiguration. Please contact support.",
+      success: false,
+    };
   }
 
   const transporter = nodemailer.createTransport({
     service: "gmail",
     auth: {
-      user: GMAIL_USER,
-      pass: GMAIL_APP_PASSWORD,
+      user: process.env.GMAIL_USER,
+      pass: process.env.GMAIL_APP_PASSWORD,
     },
   });
 
@@ -58,7 +61,9 @@ export async function sendEmailAction(
     return { error: null, success: true, timestamp: Date.now() }; // Adding timestamp so useEffect triggers when multiple same responses happen
   } catch (error) {
     console.error("Error sending email:", error);
-    return { error: "Failed to send the email. Please try again later.", success: false };
+    return {
+      error: "Failed to send the email. Please try again later.",
+      success: false,
+    };
   }
 }
-
