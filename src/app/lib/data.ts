@@ -1,27 +1,29 @@
 export const ProjectsData = [
-    {
-        id: 1,
-        title: "RockFest Classic",
-        image: 'https://getwallpapers.com/wallpaper/full/9/3/8/1483791-music-band-wallpaper-1920x1080-htc.jpg',
-        description:"Rockfest Classics is a web application built with React, TypeScript, and Material UI, designed to celebrate the most legendary rock bands of all time.",
-        githubLink: "https://github.com/sh3rlock7/RockfestClassics",
-        liveDemoLink: "https://sh3rlock7.github.io/RockfestClassics/"
-    },
-    {
-        id: 2,
-        title: "Mugen Store",
-        image:"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbQv3QgklHGfjwCVGAP4vEIlvBnT5geEm64Q&s",
-        description:"Modern e-commerce platform built with React, TypeScript, and Material UI.Uses Zustand for state management and TanStack Query for efficient data fetching, delivering a fast and seamless shopping experience",
-        githubLink: "https://github.com/sh3rlock7/mugenstore",
-        liveDemoLink: "https://mugenstore.netlify.app/"
-    },
-    {
-        id: 3,
-        title: "",
-        image: "https://getwallpapers.com/wallpaper/full/9/3/8/1483791-music-band-wallpaper-1920x1080-htc.jpg",
-        description:"",
-        githubLink: "",
-        liveDemoLink: ""
-    },
-]
-    
+  {
+    id: 1,
+    title: "RockFest Classic",
+    image: "/rockfest.jpg",
+    description:
+      "Rockfest Classics is a scalable single-page application built with React and TypeScript, leveraging Material UI to deliver a highly responsive and accessible UI architecture.",
+    githubLink: "https://github.com/sh3rlock7/RockfestClassics",
+    liveDemoLink: "https://sh3rlock7.github.io/RockfestClassics/",
+  },
+  {
+    id: 2,
+    title: "Mugen Store",
+    image: "/logo.png",
+    description:
+      "High-performance e-commerce storefront engineered with React and TypeScript. Implemented Zustand for streamlined global state updates and TanStack Query for optimal client-side caching, reducing data-fetching latency and improving overall UX.",
+    githubLink: "https://github.com/sh3rlock7/mugenstore",
+    liveDemoLink: "https://mugenstore.netlify.app/",
+  },
+  {
+    id: 3,
+    title: "MedCare Platform",
+    image: "/logo.png",
+    description:
+      "Enterprise-grade healthcare dashboard and booking system architected with Next.js 16 (App Router). Implemented SSR, Tailwind v4 styling, strict TypeScript schemas, and Prisma ORM to guarantee robust data handling and seamless clinical workflows.",
+    githubLink: "https://github.com/sh3rlock7/medcare",
+    liveDemoLink: "",
+  },
+];

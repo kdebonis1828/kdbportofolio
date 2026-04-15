@@ -27,12 +27,12 @@ export default function About() {
           transition={{ delay: 0.3, duration: 1 }}
           className="text-lg leading-relaxed text-[var(--text)]"
         >
-          Hey there 👋 I’m <span className="font-semibold text-[var(--buttons)]">Kevin De Bonis</span>, 
-          a passionate Frontend Developer based in Germany. I love crafting elegant, 
-          fast, and accessible web experiences using modern tools like{" "}
+          I’m <span className="font-semibold text-[var(--buttons)]">Kevin De Bonis</span>, 
+          a Frontend Engineer based in Germany. I architect and deliver scalable, 
+          high-performance web applications using modern ecosystem tools like{" "}
           <span className="font-semibold">React</span>,{" "}
           <span className="font-semibold">TypeScript</span>, and{" "}
-          <span className="font-semibold">TailwindCSS</span > 
+          <span className="font-semibold">TailwindCSS</span>. 
          </motion.p> 
         {/* What I do */}
         <motion.div
@@ -45,10 +45,10 @@ export default function About() {
             What I do
           </h2>
           <p className="text-lg text-[var(--text)]">
-            I build dynamic, user-centered web applications that combine performance
-            and design. My focus is clean code, accessibility, and smooth user interactions.
-            I thrive in collaborative environments and love turning ideas into functional,
-            beautiful interfaces.
+            I engineer resilient, user-centric interfaces that prioritize responsiveness and 
+            performance optimization. My approach relies on strict typing, modular architectures, 
+            and accessibility standards, ensuring maintainable codebases that drive tangible 
+            business value and seamless interactions.
           </p>
         </motion.div>
 

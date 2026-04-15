@@ -3,7 +3,6 @@ import bgMain from '../../../public/bg-main.jpg';
 import bgDesktop from '../../../public/bg-desktop.jpg';
 import Image from "next/image";
 import {motion} from "motion/react";
-import { FaArrowAltCircleDown, FaChevronDown } from 'react-icons/fa';
 
 export default function Home() {
     return (

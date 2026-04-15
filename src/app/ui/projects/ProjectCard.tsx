@@ -20,6 +20,8 @@ export const ProjectCard = ({ project }: Props) => {
         {/* Imagen */}
         <div className="relative h-[220px] overflow-hidden">
           <Image
+            width={500}
+            height={500}
             src={project.image}
             alt={project.title}
             className="w-full h-full object-cover transition-transform duration-500 hover:scale-110"
