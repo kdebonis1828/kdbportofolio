@@ -6,7 +6,7 @@ import { FaEnvelope, FaHome, FaProjectDiagram, FaUserTie } from "react-icons/fa"
 export const Navbar = () => {
   return (
     <>
-    <div className="sm:hidden z-12 flex font-bold text-[var(--text)] h-[80px] text-center justify-around w-full bg-[var(--secondary)] p-5 rounded-tr-3xl rounded-tl-3xl border-t-2 border-[var(--accent)]/50">
+    <div className="fixed bottom-0 left-0 sm:hidden z-50 flex items-center font-bold text-[var(--text)] h-[80px] text-center justify-around w-full bg-[var(--secondary)] px-5 rounded-tr-3xl rounded-tl-3xl border-t-2 border-[var(--accent)]/50 shadow-[0_-4px_15px_rgba(0,0,0,0.3)]">
       <Link href="/portfolio">
         <FaHome className="text-3xl mx-auto" />
         <span className="text-xs">Home</span>

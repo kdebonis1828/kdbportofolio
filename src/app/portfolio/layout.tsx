@@ -10,7 +10,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       >
         <div className="absolute inset-0 bg-black/30" />
       </div>
-      <div className="relative z-10 flex flex-col-reverse sm:flex-col min-h-screen">
+      <div className="relative z-10 flex flex-col min-h-screen pb-[80px] sm:pb-0">
         <Navbar />
         <main className="flex-1">{children}</main>
       </div>
